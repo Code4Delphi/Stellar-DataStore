@@ -15,6 +15,12 @@ Além disso, o Stellar DataStore oferece suporte nativo e descomplicado a **API 
 - Documentação: [https://stellards.io/Documentation/GettingStarted](https://stellards.io/Documentation/GettingStarted)
 - Onde baixar os recursos utilizados (opicional pois pode se utilizar recursos natívos ou bibliotecas para consumo de APIs REST):
   - [FNC Cloud Pack](https://www.tmssoftware.com/site/tmsfnccloudpack.asp)
+ 
+## 🏷️ Cupom de desconto
+- Use este cupom exclusivo e tenha 30% de desconto em qualquer produto da TMS:
+```
+2026Code4Delphi30
+```
 
 ## ▶️ Vídeos de demonstração dos projetos no Youtube
 - [Stellar DataStore com Delphi #01: Demonstração prática com VCL](https://www.youtube.com/watch?v=8we50_Hjtuo&list=PLLHSz4dOnnN2fQ3nJ2OXGqAOUyTg4Xdx5)
