@@ -515,6 +515,7 @@ object MainView: TMainView
       BorderColor = clSilver
       Caption = ' Pagination '
       ChildOrder = 8
+      Visible = False
       object lbPagination: TWebLabel
         Left = 187
         Top = 30
@@ -628,6 +629,7 @@ object MainView: TMainView
       TabOrder = 0
       HeightPercent = 100.000000000000000000
       WidthPercent = 100.000000000000000000
+      ExplicitTop = -6
       ColWidths = (
         24
         64
@@ -676,8 +678,10 @@ object MainView: TMainView
       'Insert'
       'Delete'
       'Cancel')
+    ExplicitTop = 370
   end
   object WebStellarDataStoreClientDataset1: TWebStellarDataStoreClientDataset
+    PersistTokens.Key = '1234'
     TableId = 0
     AfterScroll = WebStellarDataStoreClientDataset1AfterScroll
     Left = 480
@@ -690,6 +694,8 @@ object MainView: TMainView
     Top = 496
   end
   object DatasetCount: TWebStellarDataStoreClientDataset
+    PersistTokens.Key = '123'
+    PersistTokens.Enabled = True
     TableId = 0
     Left = 656
     Top = 437
