@@ -11,6 +11,7 @@ object MainView: TMainView
     Align = alTop
     BorderColor = clSilver
     Caption = '  Authentication  '
+    ExplicitTop = -6
     DesignSize = (
       1231
       373)
@@ -118,7 +119,7 @@ object MainView: TMainView
       OnClick = btnConnectClick
     end
     object btnDisconnect: TWebButton
-      Left = 125
+      Left = 129
       Top = 329
       Width = 96
       Height = 25
@@ -134,7 +135,7 @@ object MainView: TMainView
       Width = 155
       Height = 22
       Caption = 'Direct access token'
-      Checked = True
+      Checked = False
       ChildOrder = 10
       Color = clNone
       Font.Charset = DEFAULT_CHARSET
@@ -142,6 +143,7 @@ object MainView: TMainView
       Font.Height = -12
       Font.Name = 'Segoe UI'
       Font.Style = [fsBold]
+      GroupName = 'TypeAuth'
       HeightPercent = 100.000000000000000000
       ParentFont = False
       WidthPercent = 100.000000000000000000
@@ -163,15 +165,15 @@ object MainView: TMainView
       Width = 129
       Height = 22
       Caption = 'OAuth2.0 access'
-      Checked = False
+      Checked = True
       ChildOrder = 3
       Color = clNone
-      Enabled = False
       Font.Charset = DEFAULT_CHARSET
       Font.Color = clWindowText
       Font.Height = -12
       Font.Name = 'Segoe UI'
       Font.Style = [fsBold]
+      GroupName = 'TypeAuth'
       HeightPercent = 100.000000000000000000
       ParentFont = False
       WidthPercent = 100.000000000000000000
@@ -462,7 +464,7 @@ object MainView: TMainView
     end
     object edtTableJoinQuery: TWebEdit
       Left = 649
-      Top = 296
+      Top = 297
       Width = 240
       Height = 22
       ChildOrder = 24
@@ -513,6 +515,7 @@ object MainView: TMainView
       BorderColor = clSilver
       Caption = ' Pagination '
       ChildOrder = 8
+      Visible = False
       object lbPagination: TWebLabel
         Left = 187
         Top = 30
@@ -573,6 +576,8 @@ object MainView: TMainView
         HeightPercent = 100.000000000000000000
         Text = '5'
         WidthPercent = 100.000000000000000000
+        OnChange = edtTakeLimitChange
+        OnExit = edtTakeLimitExit
       end
     end
   end
@@ -584,7 +589,6 @@ object MainView: TMainView
     Align = alClient
     ChildOrder = 2
     TabOrder = 2
-    ExplicitHeight = 279
     DesignSize = (
       1231
       267)
@@ -655,7 +659,6 @@ object MainView: TMainView
       HeightPercent = 100.000000000000000000
       WidthPercent = 100.000000000000000000
       OnClick = btnClearImageClick
-      ExplicitTop = 248
     end
   end
   object WebDBNavigator1: TWebDBNavigator
@@ -675,8 +678,10 @@ object MainView: TMainView
       'Insert'
       'Delete'
       'Cancel')
+    ExplicitTop = 370
   end
   object WebStellarDataStoreClientDataset1: TWebStellarDataStoreClientDataset
+    PersistTokens.Key = '1234'
     TableId = 0
     AfterScroll = WebStellarDataStoreClientDataset1AfterScroll
     Left = 480
@@ -689,6 +694,8 @@ object MainView: TMainView
     Top = 496
   end
   object DatasetCount: TWebStellarDataStoreClientDataset
+    PersistTokens.Key = '123'
+    PersistTokens.Enabled = True
     TableId = 0
     Left = 656
     Top = 437
